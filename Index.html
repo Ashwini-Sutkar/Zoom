@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Special</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(180deg,#ff003c,#ff4d88);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* Background floating hearts */
+
+.bg-hearts span{
+    position:fixed;
+    color:rgba(255,255,255,0.5);
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    0%{transform:translateY(100vh) scale(0.6);opacity:0}
+    50%{opacity:1}
+    100%{transform:translateY(-10vh) scale(1.2);opacity:0}
+}
+
+/* Teddy Section */
+
+.hero{
+    padding-top:60px;
+}
+
+.hero img{
+    width:300px;
+    animation:softMove 3s ease-in-out infinite;
+    filter:drop-shadow(0 15px 30px rgba(0,0,0,0.4));
+}
+
+@keyframes softMove{
+    0%{transform:translateX(-10px)}
+    50%{transform:translateX(10px)}
+    100%{transform:translateX(-10px)}
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    margin-top:30px;
+}
+
+.hero span{
+    color:#ffffff;
+    font-weight:700;
+}
+
+/* Message reveal */
+
+.message{
+    font-size:60px;
+    margin-top:30px;
+    font-family:'Great Vibes',cursive;
+}
+
+/* Heart Cards Normal Shape */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin:80px 20px;
+}
+
+.card{
+    width:180px;
+    height:180px;
+    background:#ff3366;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card:before,
+.card:after{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:#ff3366;
+    border-radius:50%;
+    z-index:-1;
+}
+
+.card:before{
+    top:-90px;
+}
+
+.card:after{
+    left:90px;
+}
+
+/* Crystal Section */
+
+.crystal{
+    margin-top:100px;
+}
+
+.crystal img{
+    width:300px;
+    animation:glow 3s infinite;
+}
+
+@keyframes glow{
+    0%{filter:drop-shadow(0 0 10px white)}
+    50%{filter:drop-shadow(0 0 30px pink)}
+    100%{filter:drop-shadow(0 0 10px rgb(143, 1, 1))}
+}
+
+footer{
+    margin-top:100px;
+    padding:40px;
+   /* background:rgba(168, 32, 1, 0.3); */
+    background-image: linear-gradient(-225deg, #FF1361 0%, #ff3366 29%, #FF1361 67%, #ff3366 100%);
+    font-size:18px;
+    font-style: italic;
+    font-family: cursive;
+    
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg-hearts" id="bg-hearts"></div>
+
+<div class="hero">
+    <!-- Cute Teddy Couple -->
+    <img src="2151911853.jpg" alt="Cute Teddy Couple">
+    <img src="couple.jpg" alt="Cute Teddy Couple">
+    <img src="myGifts.jpeg" alt="Cute Teddy Couple">
+    <img src="myHand.jpeg" alt="Cute Teddy Couple">
+
+
+
+    <h1>Happy Valentine My Dear <span>Hitus</span></h1>
+
+    <div class="message">
+        You Are My Forever 💖
+        Soul "I love You" 
+    </div>
+</div>
+
+<div class="cards">
+    <div class="card">You are my Mood</div>
+    <div class="card">My Naraj Aurat</div>
+    <div class="card">Forever your Tension</div>
+    <div class="card">My happy bebu</div>
+    <div class="card">Abhi bhi Naraj hu </div>
+    <div class="card">Only n Only Uhhh</div>
+</div>
+<div>
+    तू कोई परियों की कहानी वाला हीरो नहीं है,
+गुस्सा भी करता है, नाराज़ भी हो जाता है।
+पर सच कहूँ…
+दुआ भी करता है मेरे लिए,
+ख्याल भी रखता है चुपचाप।
+
+हजार मीटर दूर सही,
+पर मेरे दिमाग की हर गली में
+तेरा ही कब्ज़ा है।
+और दिल में…
+तेरा permanent address है। ❤️
+</div>
+
+<div class="crystal">
+    <!-- 3D Crystal Couple Image -->
+    <img src="Ashu.jpeg" alt="Crystal Couple">
+    <img src="meHitu1.jpeg" alt="Crystal Couple">
+    <img src="hitu.jpeg" alt="Crystal Couple">
+
+</div>
+
+<footer>
+Created Ashu for you ❤️<br><br>
+Pyar bhi terese karungi 😘<br>
+Jhagde bhi tere sath karungi 😜<br>
+Naraj bhi tere pr hi hungi 😏<br>
+Aur phir bhi baat terese hi karungi ❤️
+</footer>
+
+<script>
+
+/* floating background hearts */
+for(let i=0;i<60;i++){
+let heart=document.createElement("span");
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(5+Math.random()*6)+"s";
+heart.style.fontSize=(10+Math.random()*20)+"px";
+document.getElementById("bg-hearts").appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
